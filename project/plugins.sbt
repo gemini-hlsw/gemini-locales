@@ -2,6 +2,6 @@ addSbtPlugin("io.github.cquiroz" % "sbt-tzdb" % "5.6.0")
 
 addSbtPlugin("io.github.cquiroz" % "sbt-locales" % "4.5.0")
 
-addSbtPlugin("edu.gemini" % "sbt-lucuma-lib" % "0.16.11")
+addSbtPlugin("edu.gemini" % "sbt-lucuma-lib" % "0.16.12")
 
 evictionErrorLevel := Level.Info
