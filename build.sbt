@@ -1,4 +1,4 @@
-ThisBuild / tlBaseVersion       := "0.12"
+ThisBuild / tlBaseVersion       := "0.13"
 ThisBuild / tlCiReleaseBranches := Seq("master")
 
 enablePlugins(ScalaJSPlugin)
@@ -20,8 +20,6 @@ cldrVersion := CLDRVersion.Version("38.1")
 localesFilter := LocalesFilter.Selection("en-US")
 
 supportNumberFormats := false
-
-scalaVersion := "3.9.0"
 
 libraryDependencies ++= Seq(
   "io.github.cquiroz" %%% "scala-java-time" % "2.11.0"
